@@ -131,3 +131,5 @@ dmypy.json
 .vscode
 
 .idea
+
+init; initial project structure and code/
